@@ -42,6 +42,8 @@ fenced code for short snippets. No tables or numbered lists: the tools don't sup
 
 ## 4. Finish
 
+- When the last section is written, call `finish_writing`: Writeopia leaves AI mode and the person
+  can edit again. Call it too when you stop early for any reason other than the person pressing Stop.
 - If a tool answers that the person pressed Stop, stop at once: don't call the Writeopia tools
   again, and tell the person the plan stopped where it was.
 - If the Writeopia tools aren't available or the app can't be reached, say so and show how to

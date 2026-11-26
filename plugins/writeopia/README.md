@@ -3,8 +3,9 @@
 Lets Claude Code write in the Writeopia app open on your computer (the desktop app or the Mac
 app): you watch the text being typed into the editor.
 
-- **Tools**: `list_folders`, `create_folder`, `create_document`, `append_to_document`. They only
-  add: nothing that is already in Writeopia is changed or deleted.
+- **Tools**: `list_folders`, `create_folder`, `create_document`, `append_to_document` and
+  `finish_writing` (ends AI mode). They only add: nothing that is already in Writeopia is changed
+  or deleted.
 - **`/writeopia:plan <task>`**: Claude Code studies the task and writes the plan into a "Plans"
   folder, section by section.
 
