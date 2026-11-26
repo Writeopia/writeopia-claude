@@ -22,10 +22,10 @@ desktop app or the Mac app), and you watch the text being typed into the editor:
 ## Install
 
 1. In Writeopia, open **Settings > AI > Claude Code** and turn on **Allow Claude Code to write**.
-2. Run the command shown there. It looks like this:
+2. Install the plugin:
 
    ```bash
-   claude plugin install writeopia --marketplace Writeopia/writeopia-claude --config writeopia_token=<secret>
+   claude plugin install writeopia --marketplace Writeopia/writeopia-claude
    ```
 
 3. Start a new Claude Code session and try `/writeopia:plan add offline caching to search`.
@@ -43,4 +43,4 @@ claude plugin validate .
 claude plugin validate plugins/writeopia
 ```
 
-To try a local copy: `claude plugin install writeopia --marketplace /path/to/writeopia-claude --config writeopia_token=<secret>`.
+To try a local copy: `claude plugin install writeopia --marketplace /path/to/writeopia-claude`.

@@ -22,21 +22,19 @@ app): you watch the text being typed into the editor.
 ## Install
 
 1. In Writeopia, open **Settings > AI > Claude Code** and turn on **Allow Claude Code to write**.
-2. Run the command shown there. It looks like this:
+2. Install the plugin:
 
    ```bash
-   claude plugin install writeopia --marketplace Writeopia/writeopia-claude --config writeopia_token=<secret>
+   claude plugin install writeopia --marketplace Writeopia/writeopia-claude
    ```
 
-   Inside Claude Code, `/plugin install writeopia --marketplace Writeopia/writeopia-claude` does the same
-   and asks for the secret.
+   Inside Claude Code, `/plugin install writeopia --marketplace Writeopia/writeopia-claude` does the same.
 3. Start a new Claude Code session and try `/writeopia:plan add offline caching to search`.
 
-If you press **New secret** in Writeopia, give the plugin the new one:
+## Who can reach Writeopia
 
-```bash
-echo '{"writeopia_token":"<new secret>"}' | claude plugin configure writeopia@writeopia --values-stdin
-```
+Only programs on this computer, and only while **Allow Claude Code to write** is on: the app
+listens on 127.0.0.1 and refuses requests from web pages. There is no secret to copy.
 
 ## While Claude Code writes
 

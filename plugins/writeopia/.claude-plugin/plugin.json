@@ -15,13 +15,5 @@
     "planning",
     "presentations",
     "slides"
-  ],
-  "userConfig": {
-    "writeopia_token": {
-      "type": "string",
-      "title": "Writeopia secret",
-      "description": "The secret in Writeopia > Settings > AI > Claude Code (the part after \"Bearer\" in the command shown there).",
-      "sensitive": true
-    }
-  }
+  ]
 }
