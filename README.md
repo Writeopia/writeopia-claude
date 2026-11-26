@@ -6,7 +6,8 @@ A [Claude Code](https://claude.com/claude-code) plugin marketplace for
 The `writeopia` plugin lets Claude Code write in the Writeopia app open on your computer (the
 desktop app or the Mac app), and you watch the text being typed into the editor:
 
-- **Tools**: `list_folders`, `create_folder`, `create_document`, `append_to_document` and
+- **Tools**: `list_folders`, `create_folder`, `create_document`, `append_to_document`,
+  `set_header_image` (the Writeopia cloud AI draws it), `list_tags`, `add_tags` and
   `finish_writing` (ends AI mode). They only add: nothing that is already in Writeopia is changed
   or deleted.
 - **`/writeopia:plan <task>`**: Claude Code studies the task and writes the plan into a "Plans"

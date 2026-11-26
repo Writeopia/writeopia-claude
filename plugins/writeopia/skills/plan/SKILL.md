@@ -40,6 +40,9 @@ this order:
 Use the Markdown the tools describe: headings, bullets, checkboxes, `> text` for a key warning,
 fenced code for short snippets. No tables or numbered lists: the tools don't support them.
 
+Once the plan is written, tag it with `add_tags`: call `list_tags` first and reuse the tags that
+fit (for example the project or area the task belongs to); add "plan" too.
+
 ## 4. Finish
 
 - When the last section is written, call `finish_writing`: Writeopia leaves AI mode and the person
