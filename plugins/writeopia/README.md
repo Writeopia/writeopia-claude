@@ -1,0 +1,34 @@
+# Writeopia plugin for Claude Code
+
+Lets Claude Code write in the Writeopia app open on your computer (the desktop app or the Mac
+app): you watch the text being typed into the editor.
+
+- **Tools**: `list_folders`, `create_folder`, `create_document`, `append_to_document`. They only
+  add: nothing that is already in Writeopia is changed or deleted.
+- **`/writeopia:plan <task>`**: Claude Code studies the task and writes the plan into a "Plans"
+  folder, section by section.
+
+## Install
+
+1. In Writeopia, open **Settings > AI > Claude Code** and turn on **Allow Claude Code to write**.
+2. Run the command shown there. It looks like this:
+
+   ```bash
+   claude plugin install writeopia --marketplace Writeopia/writeopia-claude --config writeopia_token=<secret>
+   ```
+
+   Inside Claude Code, `/plugin install writeopia --marketplace Writeopia/writeopia-claude` does the same
+   and asks for the secret.
+3. Start a new Claude Code session and try `/writeopia:plan add offline caching to search`.
+
+If you press **New secret** in Writeopia, give the plugin the new one:
+
+```bash
+echo '{"writeopia_token":"<new secret>"}' | claude plugin configure writeopia@writeopia --values-stdin
+```
+
+## While Claude Code writes
+
+Writeopia switches to AI mode: a banner shows that Claude Code is writing, the editor takes no
+input and the writing suggestions pause. **Stop** on the banner ends it: the text stays as far as
+it was typed, and Claude Code is told not to write again.

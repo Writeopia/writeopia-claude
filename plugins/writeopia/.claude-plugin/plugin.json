@@ -1,0 +1,20 @@
+{
+  "name": "writeopia",
+  "version": "0.1.0",
+  "description": "Let Claude Code write documents and folders in the Writeopia app open on your computer, and plan tasks into it with /writeopia:plan.",
+  "author": {
+    "name": "Writeopia"
+  },
+  "homepage": "https://writeopia.io",
+  "repository": "https://github.com/Writeopia/writeopia-claude",
+  "license": "MIT",
+  "keywords": ["writing", "documents", "notes", "planning"],
+  "userConfig": {
+    "writeopia_token": {
+      "type": "string",
+      "title": "Writeopia secret",
+      "description": "The secret in Writeopia > Settings > AI > Claude Code (the part after \"Bearer\" in the command shown there).",
+      "sensitive": true
+    }
+  }
+}
