@@ -21,6 +21,9 @@ Call the Writeopia `list_folders` tool.
 - Otherwise use a folder named "Plans" when there is one (any capitalization), wherever it is.
 - Otherwise make one with `create_folder` named "Plans", at the top level (`parent_folder_id`: `root`).
 
+When the folder already exists, call `list_documents` with its `folder_id` to see the plans
+already there. Link the ones related to this task in the Context section.
+
 ## 3. Write the plan into Writeopia
 
 Write it in parts, so the person watches it being written: first `create_document` in that folder
@@ -29,7 +32,9 @@ Write it in parts, so the person watches it being written: first `create_documen
 this order:
 
 - `## Goal`: what done looks like, in two or three sentences.
-- `## Context`: what you found, with file paths and names in `code`.
+- `## Context`: what you found, with file paths and names in `code`. Link a related plan
+  with a line holding only `[its title](writeopia://document/<document_id>)`, using the ids
+  from `list_documents`.
 - `## Approach`: the design, and why it beats the alternatives you considered (name them).
 - `## Steps`: a checklist (`- [ ] step`), each step small enough to do and check on its own,
   in the order to do them.
