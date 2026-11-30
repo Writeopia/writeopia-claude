@@ -8,7 +8,7 @@
     {
       "name": "writeopia",
       "source": "./plugins/writeopia",
-      "description": "Let Claude Code write documents and folders in the Writeopia app open on your computer, and plan tasks into it with /writeopia:plan."
+      "description": "Let Claude Code write documents and folders in the Writeopia app open on your computer, plan tasks into it with /writeopia:plan, and publish documents as web presentations with /writeopia:present."
     }
   ]
 }

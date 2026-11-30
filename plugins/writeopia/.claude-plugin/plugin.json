@@ -1,14 +1,21 @@
 {
   "name": "writeopia",
-  "version": "0.2.0",
-  "description": "Let Claude Code write documents and folders in the Writeopia app open on your computer, and plan tasks into it with /writeopia:plan.",
+  "version": "0.3.0",
+  "description": "Let Claude Code write documents and folders in the Writeopia app open on your computer, plan tasks into it with /writeopia:plan, and turn documents into published web presentations with /writeopia:present.",
   "author": {
     "name": "Writeopia"
   },
   "homepage": "https://writeopia.io",
   "repository": "https://github.com/Writeopia/writeopia-claude",
   "license": "MIT",
-  "keywords": ["writing", "documents", "notes", "planning"],
+  "keywords": [
+    "writing",
+    "documents",
+    "notes",
+    "planning",
+    "presentations",
+    "slides"
+  ],
   "userConfig": {
     "writeopia_token": {
       "type": "string",
