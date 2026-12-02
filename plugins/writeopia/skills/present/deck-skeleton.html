@@ -31,21 +31,49 @@
 </style>
 </head>
 <body>
+<!--
+  Every visible text lives in the JSON block below, never in the markup: each element that shows
+  a text is left empty and marked with the attribute data-wr, its value the slide id, a dot and
+  the key of the text (s2.point1). This is what lets the person edit
+  the texts in Writeopia (Edit on the presentation card) without redoing the page.
+-->
 <main id="stage">
   <section class="slide">
-    <h1>TITLE</h1>
-    <p class="muted">SUBTITLE</p>
+    <h1 data-wr="s1.title"></h1>
+    <p class="muted" data-wr="s1.subtitle"></p>
   </section>
   <section class="slide">
-    <h2>A heading</h2>
+    <h2 data-wr="s2.title"></h2>
     <ul>
-      <li>One idea per bullet</li>
-      <li>Short enough to read from the back of the room</li>
+      <li data-wr="s2.point1"></li>
+      <li data-wr="s2.point2"></li>
     </ul>
   </section>
 </main>
 <div id="bar"></div>
 <div id="count" aria-live="polite"></div>
+<script type="application/json" id="writeopia-content">{"slides":[
+  {"id":"s1","fields":[{"key":"title","text":"TITLE"},{"key":"subtitle","text":"SUBTITLE"}]},
+  {"id":"s2","fields":[{"key":"title","text":"A heading"},{"key":"point1","text":"One idea per bullet"},{"key":"point2","text":"Short enough to read from the back of the room"}]}
+]}</script>
+<script>
+(function () {
+  var content = JSON.parse(document.getElementById('writeopia-content').textContent);
+  var texts = {};
+  content.slides.forEach(function (slide) {
+    slide.fields.forEach(function (field) { texts[slide.id + '.' + field.key] = field.text; });
+  });
+  window.writeopiaText = texts;
+  function draw() {
+    document.querySelectorAll('[data-wr]').forEach(function (element) {
+      var text = texts[element.getAttribute('data-wr')];
+      if (text !== undefined) element.textContent = text;
+    });
+  }
+  draw();
+  document.addEventListener('DOMContentLoaded', draw);
+})();
+</script>
 <script>
   const slides = [...document.querySelectorAll('.slide')];
   const stage = document.getElementById('stage');
@@ -63,6 +91,9 @@
     document.getElementById('count').textContent = `${current + 1} / ${slides.length}`;
     history.replaceState(null, '', `#${current + 1}`);
   }
+
+  // Lets Writeopia picture each slide when the person later adds or removes slides.
+  window.writeopiaDeck = { count: slides.length, current: () => current, go: (i) => show(i) };
 
   addEventListener('resize', fit);
   addEventListener('keydown', (event) => {

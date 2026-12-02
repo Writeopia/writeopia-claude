@@ -1,6 +1,6 @@
 {
   "name": "writeopia",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Let Claude Code write documents and folders in the Writeopia app open on your computer, plan tasks into it with /writeopia:plan, and turn documents into published web presentations with /writeopia:present.",
   "author": {
     "name": "Writeopia"

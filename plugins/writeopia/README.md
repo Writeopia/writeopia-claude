@@ -16,8 +16,8 @@ app): you watch the text being typed into the editor.
 - **`/writeopia:present [document]`**: Claude Code turns a document (the open one by default) into
   a slide deck written as one web page, shows it to you, and publishes it: you get a public link
   that anyone can open in a browser. Publishing it again keeps the link. Needs an online
-  (premium) workspace; the published decks are listed in the document's Presentations menu,
-  where you can copy their link or unpublish them.
+  (premium) workspace; the published decks show as cards in the documents menu, where you can
+  open them, copy their link, edit their texts and slides, or unpublish them.
 
 ## Install
 
